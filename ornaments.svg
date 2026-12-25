@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160">
+ <defs>
+  <path id="spark" d="M0-12Q1-1 9 0Q1 1 0 12Q-1 1-9 0Q-1-1 0-12" fill="#ffda88"/>
+  <pattern id="stripes" width="17" height="17" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+   <rect width="17" height="17" fill="#fff5df"/><rect width="9" height="17" fill="#df3443"/>
+  </pattern>
+ </defs>
+ <path d="M49 0V47M118 0V79M181 0V30" stroke="#ffda88" stroke-width="1.5"/>
+ <path d="M42 43h14v10H42zM110 72h16v13h-16zM175 25h12v10h-12z" fill="#ffda88"/>
+ <circle cx="49" cy="72" r="24" fill="url(#stripes)"/>
+ <circle cx="118" cy="114" r="34" fill="#de3244"/>
+ <path d="M85 106l11 9 11-9 11 9 11-9 11 9 10-9M85 117l11 9 11-9 11 9 11-9 11 9 10-9" stroke="#ffe0a1" stroke-width="3" fill="none"/>
+ <circle cx="181" cy="51" r="21" fill="#ffcc71"/>
+ <path d="M181 30q-22 21 0 42q22-21 0-42v42" fill="none" stroke="#fff5df" stroke-width="3"/>
+ <use href="#spark" x="85" y="33"/><use href="#spark" x="180" y="117"/><use href="#spark" x="27" y="129"/>
+ <path stroke="#fff5df" stroke-width="4" stroke-linecap="round" d="M15 22h0m55 95h0m-21 29h0m99-99h0m53 41h0m-42 54h0M88 75h0"/>
+</svg>
